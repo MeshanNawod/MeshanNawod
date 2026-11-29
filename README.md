@@ -7,6 +7,8 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-meshannawod.github.io-7c5cff?style=for-the-badge&logo=githubpages&logoColor=white)](https://meshannawod.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-meshannawod-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meshannawod)
 [![X](https://img.shields.io/badge/X-Meshan__Nawod-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Meshan_Nawod)
+[![Tinkercad](https://img.shields.io/badge/Tinkercad-meshan-1477D1?style=for-the-badge&logo=autodesk&logoColor=white)](https://www.tinkercad.com/users/9rVPrjLnO3k-meshan)
+[![Instructables](https://img.shields.io/badge/Instructables-meshan__nawod-FAB306?style=for-the-badge&logo=instructables&logoColor=black)](https://www.instructables.com/member/meshan_nawod)
 
 </div>
 
@@ -26,7 +28,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://meshannawod.github.io/smart-attendance-management-system_v_3/"><img src="https://raw.githubusercontent.com/MeshanNawod/smart-attendance-management-system_v_3/master/docs/images/admin-dashboard.png" alt="Sentinel Swarm · Smart Attendance" width="100%"></a><br><b><a href="https://github.com/MeshanNawod/smart-attendance-management-system_v_3">Sentinel Swarm · Smart Attendance</a></b><br>
-<sub>Multi-modal attendance (fingerprint, RFID, face, voice, QR) with ESP32 and Raspberry Pi nodes and a PHP/MySQL dashboard. Exhibited at <b>Pera Nexus 2026</b>.</sub><br>
+<sub>Multi-modal attendance (fingerprint, RFID, face, voice, QR) with ESP32 and Raspberry Pi nodes and a PHP/MySQL dashboard. Exhibited at <b>Pera Nexus 2026</b>. Earlier: <a href="https://github.com/MeshanNawod/smart-attendance-management-system_v_1">v1</a> · <a href="https://github.com/MeshanNawod/smart-attendance-management-system_v_2">v2</a></sub><br>
 <a href="https://github.com/MeshanNawod/smart-attendance-management-system_v_3">Code</a> · <a href="https://meshannawod.github.io/smart-attendance-management-system_v_3/"><b>Project website ↗</b></a>
 </td>
 <td width="50%" valign="top">
@@ -74,6 +76,43 @@
 <a href="https://meshannawod.github.io/Uni-csc1002-schedule/"><img src="https://raw.githubusercontent.com/MeshanNawod/Uni-csc1002-schedule/main/docs/screenshot.png" alt="CSC1002 Schedule" width="100%"></a><br><b><a href="https://github.com/MeshanNawod/Uni-csc1002-schedule">CSC1002 Schedule</a></b><br>
 <sub>A one-page session schedule and calendar for a university course.</sub><br>
 <a href="https://github.com/MeshanNawod/Uni-csc1002-schedule">Code</a> · <a href="https://meshannawod.github.io/Uni-csc1002-schedule/"><b>Live demo ↗</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://meshannawod.github.io/8-bit-computer/"><img src="https://raw.githubusercontent.com/MeshanNawod/8-bit-computer/main/images/part4a-clock-logic.png" alt="8-Bit Breadboard Computer" width="100%"></a><br><b><a href="https://github.com/MeshanNawod/8-bit-computer">8-Bit Breadboard Computer</a></b><br>
+<sub>An 8-bit computer from 74LS logic chips, 555 timers and transistors, simulated in Tinkercad and explained step by step with the calculations. Based on Ben Eater's design.</sub><br>
+<a href="https://github.com/MeshanNawod/8-bit-computer">Code</a> · <a href="https://meshannawod.github.io/8-bit-computer/"><b>Website ↗</b></a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+
+## 🇱🇰 Platforms for Sri Lanka
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MeshanNawod/guru-hub">📚 Guru Hub</a></b><br>
+<sub>Mobile-first tutoring and past-paper site for Sri Lankan students: past papers, marking schemes, model papers and notes by grade and subject, plus teacher booking through an admin.</sub><br>
+<a href="https://github.com/MeshanNawod/guru-hub">Code</a> · <a href="https://meshannawod.github.io/guru-hub/"><b>Live site ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MeshanNawod/unimart">🛒 UniMart</a></b><br>
+<sub>Campus marketplace for university students to buy and sell items and services (tutoring, printing, design, repairs, rides). Firebase, with a no-sign-up demo mode.</sub><br>
+<a href="https://github.com/MeshanNawod/unimart">Code</a> · <a href="https://meshannawod.github.io/unimart/"><b>Live site ↗</b></a> · <a href="https://meshannawod.github.io/unimart/?demo=1">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MeshanNawod/athwala">🛠️ Athwala</a></b><br>
+<sub>Find carpenters, masons, electricians, tractors and more near you on a GPS map. Customer, worker and admin roles, in English, Sinhala and Tamil.</sub><br>
+<a href="https://github.com/MeshanNawod/athwala">Code</a> · <a href="https://meshannawod.github.io/athwala/"><b>Live site ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MeshanNawod/yathra-bus-booking">🚌 Yathra</a></b><br>
+<sub>Intercity bus seat booking for SLTB and private buses, with QR e-tickets, booking alerts by SMS and email, and consoles for conductors, drivers, owners and admins.</sub><br>
+<a href="https://github.com/MeshanNawod/yathra-bus-booking">Code</a> · <a href="https://meshannawod.github.io/yathra-bus-booking/"><b>Live demo ↗</b></a>
 </td>
 </tr>
 </table>
